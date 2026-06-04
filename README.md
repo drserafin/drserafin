@@ -3,7 +3,7 @@
 
 I am a senior at **CSU Fullerton** (Class of 2026), passionate about finding new technology tools to assist the community, understanding computer systems, and helping people navigate technology.
 
-Currently, I work as a **Substitute Computer Instructional Specialist** and **Academic Tutor** at PYLUSD
+Currently, I work as a **Computer Instructional Specialist** and **Academic Tutor** at PYLUSD
 
 - 🔭 **I’m currently working on:** **Tote-Bot (Senior Design)**, an autonomous tracked robot designed to carry heavy payloads.
 - 🌱 **I’m currently learning:** Linux Systems, Python, Algorithm Engineering, and 3D Design/Printing.
